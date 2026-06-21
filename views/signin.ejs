@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <%- include('./partials/head') %>
+        <title>Signin</title>
+    </head>
+    <body>
+        <%- include('./partials/nav') %> 
+                    <div class="container mt-4">
+                        <form method="POST">
+                            <div class="mb-3">
+                                <label class="form-label">Email address</label>
+                                <input 
+                                    type="email" 
+                                    class="form-control" 
+                                    name="email"
+                                    id="exampleInputEmail1"
+                                    area-describedby="emailHelp">
+
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input 
+                                    type="password" 
+                                    class="form-control" 
+                                    name="password"
+                                    id="exampleInputPassword1"
+                                    area-describedby="passwordHelp">
+                            </div>
+
+                            <div class="d-grid mt-3">
+                                <button 
+                                    type="submit" 
+                                    class="btn btn-primary">
+                                    Create Account
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </form>
+            </div>
+        <%- include('./partials/scripts') %>
+    </body>
+</html>

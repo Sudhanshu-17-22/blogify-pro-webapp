@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('./partials/head') %>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+    <%- include('./partials/nav') %>
+    <div class="container mt-5">
+        <h1 class="mb-4">📊 Admin Dashboard</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body text-center">
+                        <h3><%= totalUsers %></h3>
+                        <p>Total Users</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body text-center">
+                        <h3><%= totalBlogs %></h3>
+                        <p>Total Blogs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body text-center">
+                        <h3><%= totalComments %></h3>
+                        <p>Total Comments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <%- include('./partials/scripts') %>
+</body>
+</html>
